@@ -2,10 +2,6 @@
 
 **Android × on-device AI × NPU.** I build things that run locally on Snapdragon phones — LLM agents on the Hexagon NPU, and NPU-accelerated graphics on rooted Android.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YangRQ-2006/Weixuan/main/docs/Screenshots/weixuan-demo-tools.gif" width="300" alt="WeiXuan: a local LLM agent operating the phone">
-</p>
-
 ## Projects
 
 | Project | What it is | Stack |
